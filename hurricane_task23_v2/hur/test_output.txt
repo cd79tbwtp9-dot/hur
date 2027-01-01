@@ -1,0 +1,23 @@
+PASS 8 observations
+PASS DMS conversion
+PASS classes and gaps
+PASS 4 predictions
+PASS 12 points labelled
+PASS xlsx import
+PASS xls import
+Ignoring fixed y limits to fulfill fixed data aspect with adjustable data limits.
+PASS export m.png
+Ignoring fixed y limits to fulfill fixed data aspect with adjustable data limits.
+PASS export m.pdf
+Ignoring fixed y limits to fulfill fixed data aspect with adjustable data limits.
+PASS export s.pdf
+PASS export o.csv
+PASS export p.csv
+PASS pasted AI points
+PASS eye calibration (synthetic)
+PASS window min fits 1920x1080
+Ignoring fixed y limits to fulfill fixed data aspect with adjustable data limits.
++2h 02:00 AM 33° 47' 10" N 74° 15' 20" W 114 998 TS
++4h 04:00 AM 33° 53' 26" N 73° 36' 07" W 100 1005 TS
++6h 06:00 AM 33° 58' 46" N 72° 56' 39" W 89 1010 TS
++8h 08:00 AM 34° 03' 37" N 72° 17' 04" W 80 1014 TS
